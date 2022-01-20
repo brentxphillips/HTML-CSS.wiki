@@ -15,7 +15,8 @@ Use Doctype, then declare html then nest style between head tags.
 
 ## External CSS
 
-Create a separate CSS file like: style.css add it to your directory then refer to the file in the HTML
+Create a separate CSS file like: style.css add it to your directory then refer to the file in the HTML.
+Add link to head section after <title> tag (<title> goes after <head>)
 
 ```
 <link rel="stylesheet" type="text/css" href="style.css" />
