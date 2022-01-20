@@ -1,5 +1,3 @@
-# HTML and CSS Layout
-
 Use Doctype, then declare html then nest style between head tags.
 
 ```
@@ -21,4 +19,10 @@ Add link to head section after <title> tag. Note: <title> goes between <head> ta
 
 ```
 <link rel="stylesheet" type="text/css" href="style.css" />
+```
+
+## Inline CSS
+
+```
+<p style="color:white;">Something usefull here.</p>
 ```
