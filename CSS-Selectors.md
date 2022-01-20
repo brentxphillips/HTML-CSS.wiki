@@ -7,7 +7,14 @@ p {color:red:}
 
 ## # ID Selector
 
+Selectors used for single items.
+
+Selector has a # in front of name.
 #idname {colore:red:}
+
+```
+<p id="idname">hello</p>
+```
 
 ## # Class Selector
 
