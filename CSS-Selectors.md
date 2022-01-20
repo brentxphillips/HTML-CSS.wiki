@@ -26,9 +26,10 @@ Body
 
 Style items differently by nesting code in divs.
 
+```
 .classname {color:red:}
-
 p.classname {color:green:}
+```
 
 Example:
 
