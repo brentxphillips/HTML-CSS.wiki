@@ -21,8 +21,8 @@ Example:
 
 ```
 <div class="classname">
-<h1>hello</h1>
-<p>world</>
+    <h1>hello</h1>
+    <p>world</>
 </div>
 ```
 
