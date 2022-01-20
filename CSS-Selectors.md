@@ -15,12 +15,15 @@ Style items differently by nesting code in divs.
 
 .classname {color:red:}
 
-p.classname {color:red:}
+p.classname {color:green:}
 
 Example:
 
 ```
-<div class="classname"></div>
+<div class="classname">
+<h1>hello</h1>
+<p>world</>
+</div>
 ```
 
 Class selectors can reference more than one class:
