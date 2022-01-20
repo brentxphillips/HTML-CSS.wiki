@@ -26,12 +26,13 @@ Body
 
 Style items differently by nesting code in divs.
 
+Style
 ```
 .classname {color:red:}
 p.classname {color:green:}
 ```
 
-Example:
+Body Example:
 
 ```
 <div class="classname">
@@ -50,4 +51,7 @@ Class selectors can reference more than one class:
 
 ## Universal Selector
 
+Style
+```
 * {color:red:}
+```
