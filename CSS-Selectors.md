@@ -23,9 +23,9 @@ Example:
 
 Class selectors can reference more than one class:
 
-'''
+```
 <p class="classnameone classnametwo">hello world</p>
-'''
+```
 
 ## Universal Selector
 
