@@ -12,3 +12,11 @@ Use Doctype, then declare html then nest style between head tags.
 <body>
 </body>
 ```
+
+## External CSS
+
+Create a separate CSS file like: style.css add it to your directory then refer to the file in the HTML
+
+```
+<link rel="stylesheet" type="text/css" href="style.css" />
+```
