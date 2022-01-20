@@ -2,16 +2,22 @@
 
 Used to style all items.
 
+Style
+```
 p {color:red:}
-
+```
 
 ## # ID Selector
 
 Selectors used for single items.
 
 Selector has a # in front of name.
-#idname {colore:red:}
 
+Style
+```
+#idname {colore:red:}
+```
+Body
 ```
 <p id="idname">hello</p>
 ```
